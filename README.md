@@ -1,4 +1,4 @@
-# Jazz Piano Studio
+# Jazz Piano Tutorials
 
 A self-paced jazz piano practice app: warm-ups, progressions, voicings, improvisation, and tunes, with sheet music rendered by [abcjs](https://github.com/paulrosen/abcjs).
 
